@@ -1,0 +1,89 @@
+First run on companies never used while building. Commands: python score.py ; python score.py --bias 0.1
+
+300 made-up companies, seeds 900001 to 900300, 7,200 lines (one item at one location), 20 weeks each
+
+As planned
+| Stated chance | Lines | Average stated | Really ran out |
+|---|---|---|---|
+| 0% to 5% | 152 | 2% | 11% |
+| 5% to 20% | 592 | 13% | 18% |
+| 20% to 40% | 1,209 | 30% | 30% |
+| 40% to 60% | 1,742 | 50% | 52% |
+| 60% to 80% | 2,222 | 70% | 71% |
+| 80% to 95% | 1,169 | 86% | 85% |
+| 95% to 100% | 114 | 97% | 91% |
+Of 4,061 lines that really ran out, the file's own play-out alone showed 0%.
+The likely range for sales missed held the truth in 76% of companies. The aim is 80%.
+
+With one or two random what-ifs
+| Stated chance | Lines | Average stated | Really ran out |
+|---|---|---|---|
+| 0% to 5% | 165 | 2% | 8% |
+| 5% to 20% | 401 | 12% | 16% |
+| 20% to 40% | 823 | 30% | 31% |
+| 40% to 60% | 1,229 | 50% | 52% |
+| 60% to 80% | 1,661 | 70% | 72% |
+| 80% to 95% | 1,061 | 86% | 86% |
+| 95% to 100% | 1,860 | 99% | 99% |
+Of 4,922 lines that really ran out, the file's own play-out alone showed 43%.
+The likely range for sales missed held the truth in 78% of companies. The aim is 80%.
+
+Responses: 1,081 items had one to weigh up. For 932 the planner said to act.
+| | Items | Beat the runner-up | Beat doing nothing |
+|---|---|---|---|
+| Called best | 736 | 94% | 96% |
+| Too close to call | 196 | 52% | 60% |
+
+| Response chosen | Items | Stated gain | Real gain |
+|---|---|---|---|
+| order | 334 | $2,260 | $2,162 |
+| second | 497 | $5,252 | $5,353 |
+| faster | 39 | $1,591 | $1,808 |
+| move | 20 | $62 | $10 |
+| limit | 42 | $1,151 | $1,080 |
+| all | 932 | $3,730 | $3,754 |
+
+----------------------------------------------------------------
+
+300 made-up companies, seeds 900001 to 900300, 7,200 lines (one item at one location), 20 weeks each, plans wrong for good by about 10%
+
+As planned
+| Stated chance | Lines | Average stated | Really ran out |
+|---|---|---|---|
+| 0% to 5% | 149 | 2% | 34% |
+| 5% to 20% | 540 | 13% | 27% |
+| 20% to 40% | 1,277 | 31% | 38% |
+| 40% to 60% | 1,752 | 50% | 53% |
+| 60% to 80% | 2,283 | 70% | 69% |
+| 80% to 95% | 1,097 | 86% | 80% |
+| 95% to 100% | 102 | 97% | 88% |
+Of 4,161 lines that really ran out, the file's own play-out alone showed 0%.
+The likely range for sales missed held the truth in 66% of companies. The aim is 80%.
+
+With one or two random what-ifs
+| Stated chance | Lines | Average stated | Really ran out |
+|---|---|---|---|
+| 0% to 5% | 153 | 2% | 20% |
+| 5% to 20% | 403 | 13% | 26% |
+| 20% to 40% | 876 | 31% | 38% |
+| 40% to 60% | 1,250 | 50% | 53% |
+| 60% to 80% | 1,716 | 70% | 69% |
+| 80% to 95% | 1,024 | 87% | 82% |
+| 95% to 100% | 1,778 | 99% | 98% |
+Of 4,912 lines that really ran out, the file's own play-out alone showed 41%.
+The likely range for sales missed held the truth in 69% of companies. The aim is 80%.
+
+Responses: 1,036 items had one to weigh up. For 888 the planner said to act.
+| | Items | Beat the runner-up | Beat doing nothing |
+|---|---|---|---|
+| Called best | 710 | 93% | 95% |
+| Too close to call | 178 | 46% | 53% |
+
+| Response chosen | Items | Stated gain | Real gain |
+|---|---|---|---|
+| order | 322 | $1,999 | $1,949 |
+| second | 461 | $5,498 | $5,306 |
+| faster | 39 | $2,100 | $1,711 |
+| move | 18 | $100 | $44 |
+| limit | 48 | $944 | $936 |
+| all | 888 | $3,724 | $3,588 |
